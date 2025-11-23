@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRISCAR Holdings - 건축 설계 및 시공 전문 기업</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 헤더 -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <h1>KRISCAR Holdings</h1>
+            </div>
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#about" class="nav__link">회사소개</a>
+                    <ul class="nav__dropdown">
+                        <li><a href="#organization">조직도</a></li>
+                        <li><a href="#management">경영진</a></li>
+                        <li><a href="#history">회사연혁</a></li>
+                        <li><a href="#location">오시는 길</a></li>
+                    </ul>
+                </li>
+                <li class="nav__item">
+                    <a href="#business" class="nav__link">사업분야</a>
+                    <ul class="nav__dropdown">
+                        <li><a href="#design">건축설계</a></li>
+                        <li><a href="#construction">건축시공</a></li>
+                        <li><a href="#pm">PM</a></li>
+                        <li><a href="#consulting">건축컨설팅</a></li>
+                    </ul>
+                </li>
+                <li class="nav__item">
+                    <a href="#customer" class="nav__link">고객센터</a>
+                    <ul class="nav__dropdown">
+                        <li><a href="#inquiry">고객문의</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#download">자료실</a></li>
+                    </ul>
+                </li>
+                <li class="nav__item">
+                    <a href="#news" class="nav__link">뉴스센터</a>
+                </li>
+            </ul>
+            <div class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 메인 히어로 섹션 -->
+    <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+            <h2 class="hero__title">건축의 새로운 미래를 만들어갑니다</h2>
+            <p class="hero__subtitle">전문성과 혁신으로 최고의 건축 서비스를 제공합니다</p>
+            <a href="#about" class="btn btn--primary">더 알아보기</a>
+        </div>
+        <div class="hero__scroll">
+            <span>스크롤</span>
+            <div class="hero__scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- 회사 소개 섹션 -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">About Us</span>
+                <h2 class="section__title">회사소개</h2>
+                <p class="section__subtitle">KRISCAR Holdings는 건축 설계 및 시공 전문 기업입니다</p>
+            </div>
+            <div class="about__content">
+                <div class="about__card clickable" data-modal="organization">
+                    <div class="about__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke-width="2"/>
+                            <path d="M2 17L12 22L22 17" stroke-width="2"/>
+                            <path d="M2 12L12 17L22 12" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>조직도</h3>
+                    <p>체계적인 조직 구조로 효율적인 업무를 수행합니다</p>
+                    <span class="about__link">자세히 보기 →</span>
+                </div>
+                <div class="about__card clickable" data-modal="management">
+                    <div class="about__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21" stroke-width="2"/>
+                            <circle cx="9" cy="7" r="4" stroke-width="2"/>
+                            <path d="M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13" stroke-width="2"/>
+                            <path d="M16 3.13C16.8604 3.35031 17.623 3.85071 18.1676 4.55232C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89318 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>경영진</h3>
+                    <p>풍부한 경험과 전문성을 갖춘 경영진이 이끌어갑니다</p>
+                    <span class="about__link">자세히 보기 →</span>
+                </div>
+                <div class="about__card clickable" data-modal="history">
+                    <div class="about__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <rect x="3" y="4" width="18" height="18" rx="2" stroke-width="2"/>
+                            <line x1="16" y1="2" x2="16" y2="6" stroke-width="2"/>
+                            <line x1="8" y1="2" x2="8" y2="6" stroke-width="2"/>
+                            <line x1="3" y1="10" x2="21" y2="10" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>회사연혁</h3>
+                    <p>지속적인 성장과 발전을 이루어온 우리의 역사</p>
+                    <span class="about__link">자세히 보기 →</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 사업분야 섹션 -->
+    <section class="section business" id="business">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Business Area</span>
+                <h2 class="section__title">사업분야</h2>
+                <p class="section__subtitle">전문적인 건축 서비스로 고객의 가치를 창출합니다</p>
+            </div>
+            <div class="business__grid">
+                <div class="business__card clickable" data-business="design" data-modal="business-design">
+                    <div class="business__card-inner">
+                        <div class="business__number">01</div>
+                        <h3>건축설계</h3>
+                        <p>창의적이고 실용적인 설계로 공간의 가치를 극대화합니다</p>
+                        <div class="business__arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <line x1="5" y1="12" x2="19" y2="12" stroke-width="2"/>
+                                <polyline points="12 5 19 12 12 19" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="business__card clickable" data-business="construction" data-modal="business-construction">
+                    <div class="business__card-inner">
+                        <div class="business__number">02</div>
+                        <h3>건축시공</h3>
+                        <p>정확하고 안전한 시공으로 최고 품질의 건물을 완성합니다</p>
+                        <div class="business__arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <line x1="5" y1="12" x2="19" y2="12" stroke-width="2"/>
+                                <polyline points="12 5 19 12 12 19" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="business__card clickable" data-business="pm" data-modal="business-pm">
+                    <div class="business__card-inner">
+                        <div class="business__number">03</div>
+                        <h3>PM</h3>
+                        <p>체계적인 프로젝트 관리로 일정과 예산을 최적화합니다</p>
+                        <div class="business__arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <line x1="5" y1="12" x2="19" y2="12" stroke-width="2"/>
+                                <polyline points="12 5 19 12 12 19" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="business__card clickable" data-business="consulting" data-modal="business-consulting">
+                    <div class="business__card-inner">
+                        <div class="business__number">04</div>
+                        <h3>건축컨설팅</h3>
+                        <p>전문적인 컨설팅으로 최적의 건축 솔루션을 제안합니다</p>
+                        <div class="business__arrow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <line x1="5" y1="12" x2="19" y2="12" stroke-width="2"/>
+                                <polyline points="12 5 19 12 12 19" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 통계 섹션 -->
+    <section class="section stats">
+        <div class="container">
+            <div class="stats__grid">
+                <div class="stats__item">
+                    <div class="stats__number" data-target="100">0</div>
+                    <div class="stats__label">프로젝트</div>
+                </div>
+                <div class="stats__item">
+                    <div class="stats__number" data-target="50">0</div>
+                    <div class="stats__label">고객사</div>
+                </div>
+                <div class="stats__item">
+                    <div class="stats__number" data-target="20">0</div>
+                    <div class="stats__label">경력년수</div>
+                </div>
+                <div class="stats__item">
+                    <div class="stats__number" data-target="98">0</div>
+                    <div class="stats__label">만족도(%)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 고객센터 섹션 -->
+    <section class="section customer" id="customer">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Customer Center</span>
+                <h2 class="section__title">고객센터</h2>
+                <p class="section__subtitle">언제나 고객과 함께합니다</p>
+            </div>
+            <div class="customer__grid">
+                <div class="customer__card">
+                    <h3>고객문의</h3>
+                    <p>궁금한 사항이 있으시면 언제든지 문의해주세요</p>
+                    <button class="btn btn--outline" data-modal="inquiry">문의하기</button>
+                </div>
+                <div class="customer__card">
+                    <h3>FAQ</h3>
+                    <p>자주 묻는 질문을 확인하세요</p>
+                    <button class="btn btn--outline" data-modal="faq">자세히 보기</button>
+                </div>
+                <div class="customer__card">
+                    <h3>자료실</h3>
+                    <p>회사 소개서 및 각종 자료를 다운로드하세요</p>
+                    <button class="btn btn--outline" data-modal="download">다운로드</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 뉴스센터 섹션 -->
+    <section class="section news" id="news">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">News Center</span>
+                <h2 class="section__title">뉴스센터</h2>
+                <p class="section__subtitle">KRISCAR Holdings의 최신 소식을 확인하세요</p>
+            </div>
+            <div class="news__grid">
+                <div class="news__card">
+                    <div class="news__date">2024.01.15</div>
+                    <h3>신규 프로젝트 착공</h3>
+                    <p>분당 신규 오피스 빌딩 프로젝트 착공식을 진행했습니다.</p>
+                    <button class="btn btn--outline btn--small" data-modal="news-1">자세히 보기</button>
+                </div>
+                <div class="news__card">
+                    <div class="news__date">2024.01.10</div>
+                    <h3>건축설계 인증 획득</h3>
+                    <p>최고 등급의 건축설계 인증을 획득했습니다.</p>
+                    <button class="btn btn--outline btn--small" data-modal="news-2">자세히 보기</button>
+                </div>
+                <div class="news__card">
+                    <div class="news__date">2024.01.05</div>
+                    <h3>신입사원 채용 공고</h3>
+                    <p>건축설계 및 PM 분야 신입사원을 채용합니다.</p>
+                    <button class="btn btn--outline btn--small" data-modal="news-3">자세히 보기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 모달들 -->
+    <!-- 조직도 모달 -->
+    <div class="modal" id="modal-organization">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>조직도</h2>
+            <div class="modal__body">
+                <div class="organization-chart">
+                    <div class="org-level">
+                        <div class="org-box">대표이사</div>
+                    </div>
+                    <div class="org-level">
+                        <div class="org-box">설계본부</div>
+                        <div class="org-box">시공본부</div>
+                        <div class="org-box">PM본부</div>
+                        <div class="org-box">컨설팅본부</div>
+                    </div>
+                    <div class="org-level">
+                        <div class="org-box">기획팀</div>
+                        <div class="org-box">디자인팀</div>
+                        <div class="org-box">시공팀</div>
+                        <div class="org-box">품질관리팀</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 경영진 모달 -->
+    <div class="modal" id="modal-management">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>경영진</h2>
+            <div class="modal__body">
+                <div class="management-grid">
+                    <div class="management-card">
+                        <div class="management-avatar">대표</div>
+                        <h3>홍길동</h3>
+                        <p class="management-role">대표이사</p>
+                        <p>건축 설계 및 시공 분야 30년 경력</p>
+                    </div>
+                    <div class="management-card">
+                        <div class="management-avatar">설계</div>
+                        <h3>김철수</h3>
+                        <p class="management-role">설계본부장</p>
+                        <p>건축설계 전문가, 다수의 수상 경력</p>
+                    </div>
+                    <div class="management-card">
+                        <div class="management-avatar">시공</div>
+                        <h3>이영희</h3>
+                        <p class="management-role">시공본부장</p>
+                        <p>건축시공 및 품질관리 전문가</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 회사연혁 모달 -->
+    <div class="modal" id="modal-history">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>회사연혁</h2>
+            <div class="modal__body">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-content">
+                            <h3>신규 프로젝트 100건 달성</h3>
+                            <p>누적 프로젝트 100건을 달성했습니다.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2020</div>
+                        <div class="timeline-content">
+                            <h3>PM 본부 신설</h3>
+                            <p>프로젝트 관리 전문 본부를 신설했습니다.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2015</div>
+                        <div class="timeline-content">
+                            <h3>건축시공 인증 획득</h3>
+                            <p>최고 등급 건축시공 인증을 획득했습니다.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2010</div>
+                        <div class="timeline-content">
+                            <h3>회사 설립</h3>
+                            <p>KRISCAR Holdings를 설립했습니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 사업분야 모달들 -->
+    <div class="modal" id="modal-business-design">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>건축설계</h2>
+            <div class="modal__body">
+                <h3>서비스 내용</h3>
+                <ul>
+                    <li>주거시설 설계 (아파트, 주택, 오피스텔)</li>
+                    <li>상업시설 설계 (오피스, 상가, 호텔)</li>
+                    <li>공공시설 설계 (학교, 병원, 문화시설)</li>
+                    <li>인테리어 설계</li>
+                </ul>
+                <h3>주요 실적</h3>
+                <p>다수의 주거 및 상업시설 설계를 완료하여 고객 만족도를 높였습니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-business-construction">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>건축시공</h2>
+            <div class="modal__body">
+                <h3>서비스 내용</h3>
+                <ul>
+                    <li>신축 공사</li>
+                    <li>리모델링 공사</li>
+                    <li>증축 공사</li>
+                    <li>인테리어 공사</li>
+                </ul>
+                <h3>품질 관리</h3>
+                <p>엄격한 품질 관리 시스템으로 안전하고 견고한 건물을 완성합니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-business-pm">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>PM (Project Management)</h2>
+            <div class="modal__body">
+                <h3>서비스 내용</h3>
+                <ul>
+                    <li>프로젝트 일정 관리</li>
+                    <li>예산 관리 및 최적화</li>
+                    <li>품질 관리</li>
+                    <li>리스크 관리</li>
+                </ul>
+                <h3>전문성</h3>
+                <p>체계적인 프로젝트 관리로 일정 준수율 98% 이상을 달성하고 있습니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-business-consulting">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>건축컨설팅</h2>
+            <div class="modal__body">
+                <h3>서비스 내용</h3>
+                <ul>
+                    <li>건축 계획 컨설팅</li>
+                    <li>법규 검토 및 대응</li>
+                    <li>비용 분석 및 최적화</li>
+                    <li>기술 검토</li>
+                </ul>
+                <h3>전문성</h3>
+                <p>풍부한 경험과 전문 지식을 바탕으로 최적의 건축 솔루션을 제안합니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 고객문의 모달 -->
+    <div class="modal" id="modal-inquiry">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>고객문의</h2>
+            <div class="modal__body">
+                <form class="inquiry-form" id="inquiryForm">
+                    <div class="form-group">
+                        <label for="name">이름 *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">이메일 *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">연락처 *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">문의제목 *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">선택해주세요</option>
+                            <option value="design">건축설계</option>
+                            <option value="construction">건축시공</option>
+                            <option value="pm">PM</option>
+                            <option value="consulting">건축컨설팅</option>
+                            <option value="other">기타</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">문의내용 *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">문의하기</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ 모달 -->
+    <div class="modal" id="modal-faq">
+        <div class="modal__overlay"></div>
+        <div class="modal__content modal__content--large">
+            <button class="modal__close">&times;</button>
+            <h2>자주 묻는 질문 (FAQ)</h2>
+            <div class="modal__body">
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>건축 설계 비용은 어떻게 책정되나요?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>건축물의 규모, 용도, 복잡도에 따라 설계비가 결정됩니다. 정확한 견적을 원하시면 상담을 통해 안내해드립니다.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>시공 기간은 얼마나 걸리나요?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>건축물의 규모와 종류에 따라 다르지만, 일반적으로 소규모 건물은 6개월~1년, 대규모 건물은 1년~2년 정도 소요됩니다.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>PM 서비스는 어떤 것인가요?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>프로젝트 관리(PM) 서비스는 건축 프로젝트의 전 과정을 체계적으로 관리하여 일정, 예산, 품질을 최적화하는 서비스입니다.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>건축 허가 관련 도움을 받을 수 있나요?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>네, 건축 컨설팅 서비스를 통해 건축 허가 관련 법규 검토 및 대응을 도와드립니다.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>견적 상담은 무료인가요?</h3>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>네, 초기 상담 및 견적은 무료로 제공됩니다. 자세한 상담을 원하시면 연락주시기 바랍니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 자료실 모달 -->
+    <div class="modal" id="modal-download">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>자료실</h2>
+            <div class="modal__body">
+                <div class="download-list">
+                    <div class="download-item">
+                        <div class="download-icon">📄</div>
+                        <div class="download-info">
+                            <h3>회사 소개서</h3>
+                            <p>PDF, 2.5MB</p>
+                        </div>
+                        <button class="btn btn--primary btn--small">다운로드</button>
+                    </div>
+                    <div class="download-item">
+                        <div class="download-icon">📋</div>
+                        <div class="download-info">
+                            <h3>사업분야 안내서</h3>
+                            <p>PDF, 1.8MB</p>
+                        </div>
+                        <button class="btn btn--primary btn--small">다운로드</button>
+                    </div>
+                    <div class="download-item">
+                        <div class="download-icon">📊</div>
+                        <div class="download-info">
+                            <h3>프로젝트 포트폴리오</h3>
+                            <p>PDF, 5.2MB</p>
+                        </div>
+                        <button class="btn btn--primary btn--small">다운로드</button>
+                    </div>
+                    <div class="download-item">
+                        <div class="download-icon">📝</div>
+                        <div class="download-info">
+                            <h3>채용 안내서</h3>
+                            <p>PDF, 0.9MB</p>
+                        </div>
+                        <button class="btn btn--primary btn--small">다운로드</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 뉴스 모달들 -->
+    <div class="modal" id="modal-news-1">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>신규 프로젝트 착공</h2>
+            <div class="modal__body">
+                <p class="news-date">2024.01.15</p>
+                <p>분당 신규 오피스 빌딩 프로젝트 착공식을 진행했습니다. 이 프로젝트는 총 연면적 5,000㎡ 규모로 2025년 상반기 완공 예정입니다.</p>
+                <p>최신 설계 기술과 친환경 건축 기법을 적용하여 에너지 효율을 높이고 쾌적한 업무 공간을 제공할 예정입니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-news-2">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>건축설계 인증 획득</h2>
+            <div class="modal__body">
+                <p class="news-date">2024.01.10</p>
+                <p>KRISCAR Holdings가 최고 등급의 건축설계 인증을 획득했습니다. 이는 우리의 설계 품질과 전문성을 인정받은 결과입니다.</p>
+                <p>앞으로도 고품질의 건축 설계 서비스를 제공하여 고객 만족도를 높이겠습니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-news-3">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2>신입사원 채용 공고</h2>
+            <div class="modal__body">
+                <p class="news-date">2024.01.05</p>
+                <p>건축설계 및 PM 분야 신입사원을 채용합니다.</p>
+                <h3>채용 분야</h3>
+                <ul>
+                    <li>건축설계사 (2명)</li>
+                    <li>PM 전문가 (1명)</li>
+                </ul>
+                <h3>지원 방법</h3>
+                <p>이메일: holdings21@naver.com</p>
+                <p>전화: 031)261-3076</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3>KRISCAR Holdings</h3>
+                    <p>건축 설계 및 시공 전문 기업</p>
+                </div>
+                <div class="footer__section">
+                    <h4>주소</h4>
+                    <p>경기도 성남시 분당구 정자일로 767, A동 312호<br>(정자동, 분당프리미어오피스텔)</p>
+                </div>
+                <div class="footer__section">
+                    <h4>연락처</h4>
+                    <p>TEL: 031)261-3076</p>
+                    <p>Email: holdings21@naver.com</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 KRISCAR Holdings. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
